@@ -1,49 +1,40 @@
-# Trạm 4 · Luật xử lý
+# Keeply · Quyết định tuần tới
 
-Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số vượt mức · **TRONG / TRÊN** bao lâu hoặc bao nhiêu khách · **VÀ** mẫu đủ lớn (khi số dễ nhiễu) · **THÌ** hành động bắt đầu bằng động từ · **KHÔNG THÌ** điều bị cấm.
+Chỉ chạy luật khi đủ cửa sổ và mẫu. Ưu tiên theo thứ tự dưới đây nếu cùng chạm ngưỡng. Các cỡ mẫu là mức tối thiểu đề xuất cho thử nghiệm, không bảo đảm ý nghĩa thống kê.
 
-- Chọn 5 chỉ số quan trọng nhất, ưu tiên chỉ số báo sớm; mỗi chỉ số một luật. Ghi `id` ở tiêu đề luật.
-- Ngưỡng trong NẾU lấy từ `3-thresholds.md`.
-- Luật ngừng (vế THÌ bảo bạn dừng một việc đang làm): thêm `⏹` cuối tiêu đề. **Ít nhất 2 luật ⏹.**
-- Vế THÌ không dùng: xem xét, cân nhắc, đánh giá lại, theo dõi thêm.
-- Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
-- Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
+## Luật 1 · O1 ⏹
+- NẾU: O1 > 29.000đ/người/tháng
+- TRONG: 1 tháng đã chốt
+- THÌ: Dừng tạo lại bản tóm tắt tự động khi nội dung không đổi, giao kỹ sư đối soát chi phí gọi lặp theo mã cuộc họp ngay thứ Hai.
+- KHÔNG THÌ: Không mua thêm lượt cài để bù phần lãi mất trên mỗi thuê bao.
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 2 · L2 ⏹
+- NẾU: L2 dự phóng > 95.000đ/người/tháng
+- TRONG: 2 lần chốt tuần liên tiếp trong cùng tháng
+- VÀ: Mỗi lần có ít nhất 10 người thuộc nhóm nặng.
+- THÌ: Dừng bật mặc định tính năng sinh nhiều phiên bản biên bản cho nhóm nặng, thử cho người dùng chọn một mẫu trước khi chạy.
+- KHÔNG THÌ: Không khóa toàn bộ nhóm dùng nhiều vì họ có thể là những người dễ gia hạn nhất.
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · G1 ⏹
+- NẾU: G1 > 5,63%
+- TRONG: 1 tháng trọn vẹn
+- VÀ: Có ít nhất 100 thuê bao đầu tháng để một người rời đi làm tỷ lệ đổi tối đa 1 điểm phần trăm.
+- THÌ: Đóng băng tăng ngân sách quảng cáo và mời 5 khách vừa rời gói phỏng vấn về cuộc họp cuối trong tuần tới.
+- KHÔNG THÌ: Không phát mã giảm giá đại trà để che tỷ lệ rời bỏ.
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 4 · O2 ⏹
+- NẾU: O2 > 426.000đ/khách mới
+- TRONG: 1 tháng đã đối soát
+- VÀ: Có ít nhất 30 khách mới từ quảng cáo hoặc đã chi hết 426.000đ mà không có đơn nào.
+- THÌ: Dừng nhóm quảng cáo có CAC cao nhất, xuất bảng chi và đơn đầu tiên theo chiến dịch.
+- KHÔNG THÌ: Không gộp khách tự nhiên vào mẫu để hạ CAC báo cáo.
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
-
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 5 · O3
+- NẾU: O3 > 0,4 người miễn phí/người trả phí (từ vàng)
+- TRONG: 1 tháng đã chốt
+- THÌ: Thử màn hình nâng cấp sau biên bản thứ ba trên một nửa nhóm đủ điều kiện tuần tới, giữ nhóm còn lại làm đối chứng.
+- KHÔNG THÌ: Không tặng thêm lượt họp miễn phí để tăng số người hoạt động.
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi giảm L2, G1 của nhóm thử nghiệm không được vượt 5,63%/tháng hoặc cao hơn nhóm đối chứng. Nếu vi phạm thì hoàn tác, nếu chưa đủ kỳ gia hạn thì chưa nhân rộng.

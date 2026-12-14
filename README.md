@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Nguyễn Văn Tuấn
+- Mã học viên: 2A202604121
+- Lớp: K5 - Track 1
+- Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Giữ chân W1 đợt 3 còn 49%, giảm 6 điểm phần trăm so với đợt 2, XÁM vì chưa có mốc.
+- Luật chạy đầu tiên: Luật 5 vì tháng đầu có 9.000 ÷ 610 ≈ 14,75 người miễn phí mỗi người trả tiền, vượt 0,4 nên thử nhắc nâng cấp sau cuộc họp thứ ba.
+- Tôi sẽ KHÔNG: Tặng thêm lượt ngoài 3 cuộc họp miễn phí mỗi tháng để tăng số người hoạt động.
