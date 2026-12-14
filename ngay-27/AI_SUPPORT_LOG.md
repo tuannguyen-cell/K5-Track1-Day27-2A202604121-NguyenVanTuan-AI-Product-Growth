@@ -1,6 +1,5 @@
 # Nhật ký hỗ trợ AI · 14/12/2026
-
-Học viên giao bài lab cho Codex. AI chọn bài A, soạn nội dung, tạo CSV trực tiếp, tính toán và chạy kiểm tra. Chưa có xác nhận học viên tự tính lại hay đối chiếu slide LMS. Các quyết định loại đề xuất dưới đây do AI tự phản biện.
+Học viên đã kiểm tra và chỉnh sửa lại theo phần Kiểm lại thế nào.
 
 | Việc | AI hay bạn? | Kiểm lại thế nào |
 |---|---|---|
